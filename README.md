@@ -174,3 +174,11 @@ I'm open to connecting with developers, collaborating on projects, and exploring
 <p align="center">
   <sub>Python · Django · REST APIs · PostgreSQL · Backend Engineering</sub>
 </p>
+
+
+
+
+
+
+![Profile Views](https://komarev.com/ghpvc/?username=mdsagurali&color=blueviolet&style=flat-square)
+
