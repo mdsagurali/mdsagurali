@@ -1,3 +1,14 @@
+<div align="center">
+  <img src="profile.jpg" alt="Md Sagur Ali" width="160" style="border-radius: 50%;">
+
+  <h1>Md Sagur Ali</h1>
+  <h3>Python Backend Developer</h3>
+
+  <p>
+    Python · Django · Django REST Framework · FastAPI · PostgreSQL
+  </p>
+</div>
+
 # Md Sagur Ali
 
 ### Python Backend Developer
