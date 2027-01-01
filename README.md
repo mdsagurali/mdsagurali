@@ -1,12 +1,10 @@
- <div align="right">
-  <img src="https://github.com/mdsagurali.png" alt="Md Sagur Ali" width="150">
+ <div align="center">
+  <img src="https://github.com/mdsagurali.png" alt="Md Sagur Ali" width="170" style="border-radius: 50%;">
+
+  <h1>Md Sagur Ali</h1>
+  <h3>Python Backend Developer</h3>
+  <p>Python · Django · Django REST Framework · FastAPI · PostgreSQL</p>
 </div>
-
-# Md Sagur Ali
-
-### Python Backend Developer
-
-**Python · Django · Django REST Framework · FastAPI · PostgreSQL**
 
 I build backend applications and REST APIs with a focus on clean code, database design, maintainability, and practical problem-solving.
 
