@@ -1,19 +1,12 @@
-<div align="center">
-  <img src="profile.jpg" alt="Md Sagur Ali" width="160" style="border-radius: 50%;">
-
-  <h1>Md Sagur Ali</h1>
-  <h3>Python Backend Developer</h3>
-
-  <p>
-    Python · Django · Django REST Framework · FastAPI · PostgreSQL
-  </p>
+ <div align="right">
+  <img src="https://github.com/mdsagurali.png" alt="Md Sagur Ali" width="150">
 </div>
 
 # Md Sagur Ali
 
 ### Python Backend Developer
 
-**Python | Django | Django REST Framework | FastAPI | PostgreSQL**
+**Python · Django · Django REST Framework · FastAPI · PostgreSQL**
 
 I build backend applications and REST APIs with a focus on clean code, database design, maintainability, and practical problem-solving.
 
@@ -46,24 +39,28 @@ I continuously improve my engineering skills through hands-on projects, experime
 
 ## Technical Skills
 
-### Programming Languages
+**Programming Languages**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-### Backend Frameworks
+**Backend Frameworks**
+
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
-### Databases and API Tools
+**Databases and API Tools**
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 
-### Tools and Development Environment
+**Tools and Development Environment**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
@@ -78,11 +75,11 @@ I continuously improve my engineering skills through hands-on projects, experime
 
 ### 1. RONGORA — Modern E-commerce Platform
 
-A modern e-commerce backend platform developed as my industrial attachment project at BD Calling IT Ltd.
+A modern e-commerce backend platform developed as my industrial attachment final project at BD Calling IT Ltd.
 
 **Technologies:** Python, Django, Django REST Framework, PostgreSQL, Redis, Celery, Django Channels, WebSocket, Git.
 
-[View GitHub Profile](https://github.com/mdsagurali)
+[View RONGORA Repository](https://github.com/mdsagurali/Rongora)
 
 ### 2. NEXIS LOGIX — Inventory Management System
 
@@ -167,10 +164,10 @@ I use GitHub to develop projects, experiment with backend technologies, document
 
 I'm open to connecting with developers, collaborating on projects, and exploring Junior Python Backend Developer opportunities.
 
-- **GitHub:** https://github.com/mdsagurali
-- **LinkedIn:** https://www.linkedin.com/in/mdsagurali/
-- **Portfolio:** https://mdsagurali.github.io/
-- **Email:** mdsagurali.bd@gmail.com
+- **GitHub:** [github.com/mdsagurali](https://github.com/mdsagurali)
+- **LinkedIn:** [linkedin.com/in/mdsagurali](https://www.linkedin.com/in/mdsagurali/)
+- **Portfolio:** [mdsagurali.github.io](https://mdsagurali.github.io/)
+- **Email:** [mdsagurali.bd@gmail.com](mailto:mdsagurali.bd@gmail.com)
 
 ---
 
